@@ -6,9 +6,9 @@ import type { ReactNode } from "react";
 
 const navigation = [
   { href: "/", label: "Home" },
-  { href: "/grammar", label: "Grammar Guide" },
+  { href: "/grammar", label: "Tips for Improving" },
   { href: "/interview", label: "Interview Practice" },
-  { href: "/quiz", label: "Quick Quiz" },
+  { href: "/ai-guide", label: "AI Guide" },
 ];
 
 export default function Navbar({ rightSlot }: { rightSlot?: ReactNode }) {

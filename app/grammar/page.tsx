@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Navbar from "../../components/Navbar";
+import QuizSection from "../../components/QuizSection";
 import { grammarTopics } from "../data";
 
 type GrammarFilter = "All lessons" | "Tenses" | "Foundations";
@@ -41,9 +42,9 @@ export default function GrammarPage() {
             <span className="grid size-6 place-items-center rounded-md bg-rose-100 text-rose-800">01</span>
             THE ENCHANTMENT &amp; CRAFTING GUIDE
           </span>
-          <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-rose-800">Grammar, made simple.</h1>
+          <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-rose-800">Tips for Improving</h1>
           <p className="mt-2 text-sm leading-6 text-rose-700">
-            Clear patterns and real examples to help you build a strong foundation.
+            Want to level up your English? Start by exploring more grammar and vocabulary, then test yourself with a quick quiz and a fun conversation practice.
           </p>
         </section>
 
@@ -151,6 +152,8 @@ export default function GrammarPage() {
             </span>
           </div>
         </div>
+
+        <QuizSection />
       </main>
     </div>
   );
