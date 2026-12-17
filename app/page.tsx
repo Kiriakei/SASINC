@@ -4,7 +4,7 @@ import Navbar from "../components/Navbar";
 const featureCards = [
   {
     href: "/grammar",
-    title: "Grammar Guide",
+    title: "Tips for Improving",
     description: "Build a solid base with clear patterns, examples, and quick tips.",
     icon: "▤",
   },
@@ -15,9 +15,9 @@ const featureCards = [
     icon: "◈",
   },
   {
-    href: "/quiz",
-    title: "Quick Quiz",
-    description: "Check what you know with short, friendly practice rounds.",
+    href: "/ai-guide",
+    title: "AI Guide",
+    description: "Explore practical ways to practice English using AI applications.",
     icon: "✦",
   },
 ];
